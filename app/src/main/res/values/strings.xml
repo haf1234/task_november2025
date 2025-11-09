@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">ScratchCardO2</string>
+	<string name="state_unscratched">Unscratched</string>
+	<string name="state_scratched">Scratched</string>
+	<string name="state_activated">Activated</string>
+	<string name="btn_go_scratch">Go to scratch</string>
+	<string name="scratch_title">Scratch</string>
+	<string name="scratch_to_reveal">Scratch to reveal</string>
+	<string name="activating_card_in_progress">Activating card in progress…</string>
+	<string name="scratch_card_subtitle">Scratch card</string>
+	<string name="scratch_card_description">Use your finger to scratch the area and reveal the code. When finished, we will automatically start activation.</string>
+	<string name="code_label">Code:</string>
+	<string name="activate_title">Activate</string>
+	<string name="btn_activate">Activate card</string>
+	<string name="activation_in_progress">Activation in progress…</string>
+	<string name="activation_success_title">Activation successful</string>
+	<string name="activation_success_msg">Your scratch card was successfully activated.</string>
+	<string name="activation_failed_title">Activation failed</string>
+	<string name="activation_failed_msg">The version check did not pass. Try again later.</string>
+	<string name="btn_ok">OK</string>
+	<string name="btn_return_home">Return Home</string>
+	<string name="language">Language</string>
+	<string name="lang_en">English</string>
+	<string name="lang_sk">Slovak</string>
+	<string name="lang_pl">Polish</string>
+	<string name="home_card_title">Scratch card</string>
+	<string name="home_card_subtitle">Tap to scratch and reveal your code</string>
+	<string name="home_card_subtitle_scratched">Activate your card %1$s</string>
+	<string name="home_card_subtitle_activated">Your scratch card is active</string>
+	<string name="card_activated_headline">Card activated</string>
+	<string name="card_will_be_activated">Your card %1$s will be activated</string>
+	<string name="dialog_scratched_title">Card scratched</string>
+	<string name="dialog_scratched_message">Do you want to activate the card or restart and scratch again?</string>
+	<string name="btn_restart">Restart</string>
+</resources>
+
+

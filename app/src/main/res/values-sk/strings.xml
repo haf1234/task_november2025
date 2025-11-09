@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">O2 Stieracia Karta</string>
+	<string name="state_unscratched">Nestieraná</string>
+	<string name="state_scratched">Odstieraná</string>
+	<string name="state_activated">Aktivovaná</string>
+	<string name="btn_go_scratch">Prejsť na stieranie</string>
+	<string name="scratch_title">Stieranie</string>
+	<string name="scratch_to_reveal">Stierajte pre odhalenie</string>
+	<string name="activating_card_in_progress">Prebieha aktivácia karty…</string>
+	<string name="scratch_card_subtitle">Stieracia karta</string>
+	<string name="scratch_card_description">Prstom zotrite plochu a odhaľte kód. Po dokončení automaticky spustíme aktiváciu.</string>
+	<string name="code_label">Kód:</string>
+	<string name="activate_title">Aktivovať</string>
+	<string name="btn_activate">Aktivovať kartu</string>
+	<string name="activation_in_progress">Prebieha aktivácia…</string>
+	<string name="activation_success_title">Aktivácia úspešná</string>
+	<string name="activation_success_msg">Vaša stieracia karta bola úspešne aktivovaná.</string>
+	<string name="activation_failed_title">Aktivácia zlyhala</string>
+	<string name="activation_failed_msg">Kontrola verzie neprešla. Skúste znova neskôr.</string>
+	<string name="btn_ok">OK</string>
+	<string name="btn_return_home">Späť domov</string>
+	<string name="language">Jazyk</string>
+	<string name="lang_en">Angličtina</string>
+	<string name="lang_sk">Slovenčina</string>
+	<string name="lang_pl">Polština</string>
+	<string name="home_card_title">Stieracia karta</string>
+	<string name="home_card_subtitle">Ťuknite a zotrite plochu pre odhalenie kódu</string>
+	<string name="home_card_subtitle_scratched">Aktivujte vašu kartu %1$s</string>
+	<string name="home_card_subtitle_activated">Vaša stieracia karta je aktívna</string>
+	<string name="card_activated_headline">Karta aktivovaná</string>
+	<string name="card_will_be_activated">Vaša karta %1$s bude aktivovaná</string>
+	<string name="dialog_scratched_title">Karta je zotretá</string>
+	<string name="dialog_scratched_message">Chcete kartu aktivovať alebo reštartovať a znovu zotrieť?</string>
+	<string name="btn_restart">Reštartovať</string>
+</resources>
+
+

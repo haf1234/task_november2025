@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">Karta Zdrapka O2</string>
+	<string name="state_unscratched">Niezdrapana</string>
+	<string name="state_scratched">Zdrapana</string>
+	<string name="state_activated">Aktywowana</string>
+	<string name="btn_go_scratch">Przejdź do zdrapania</string>
+	<string name="scratch_title">Zdrapuj</string>
+	<string name="scratch_to_reveal">Zdrap, aby odkryć</string>
+	<string name="activating_card_in_progress">Trwa aktywacja karty…</string>
+	<string name="scratch_card_subtitle">Karta zdrapka</string>
+	<string name="scratch_card_description">Użyj palca, aby zdrapać obszar i odkryć kod. Po zakończeniu automatycznie rozpoczniemy aktywację.</string>
+	<string name="code_label">Kod:</string>
+	<string name="activate_title">Aktywuj</string>
+	<string name="btn_activate">Aktywuj kartę</string>
+	<string name="activation_in_progress">Trwa aktywacja…</string>
+	<string name="activation_success_title">Aktywacja udana</string>
+	<string name="activation_success_msg">Twoja karta zdrapka została pomyślnie aktywowana.</string>
+	<string name="activation_failed_title">Aktywacja nieudana</string>
+	<string name="activation_failed_msg">Weryfikacja wersji nie powiodła się. Spróbuj ponownie później.</string>
+	<string name="btn_ok">OK</string>
+	<string name="btn_return_home">Wróć do domu</string>
+	<string name="language">Język</string>
+	<string name="lang_en">Angielski</string>
+	<string name="lang_sk">Słowacki</string>
+	<string name="lang_pl">Polski</string>
+	<string name="home_card_title">Karta zdrapka</string>
+	<string name="home_card_subtitle">Stuknij, aby zdrapać i odkryć kod</string>
+	<string name="home_card_subtitle_scratched">Aktywuj swoją kartę %1$s</string>
+	<string name="home_card_subtitle_activated">Twoja karta zdrapka jest aktywna</string>
+	<string name="card_activated_headline">Karta aktywowana</string>
+	<string name="card_will_be_activated">Twoja karta %1$s zostanie aktywowana</string>
+	<string name="dialog_scratched_title">Karta zdrapana</string>
+	<string name="dialog_scratched_message">Chcesz aktywować kartę czy zresetować i zdrapać ponownie?</string>
+	<string name="btn_restart">Zresetuj</string>
+</resources>
+
+

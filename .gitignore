@@ -1,0 +1,50 @@
+# Gradle
+.gradle/
+build/
+*build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.fleet/
+
+# Local configuration
+local.properties
+gradle.properties.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keystores (do not commit real keys)
+*.jks
+*.keystore
+keystore.properties
+
+# Logs
+*.log
+
+# Android specific
+captures/
+.externalNativeBuild/
+.cxx/
+app/release/
+app/debug/
+*.apk
+*.aab
+
+# Kotlin/Java
+out/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# NDK
+obj/
+
+

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+	android:width="108dp"
+	android:height="108dp"
+	android:viewportWidth="108"
+	android:viewportHeight="108">
+	<!-- Card base -->
+	<path
+		android:fillColor="#FFFFFF"
+		android:pathData="M24,30 h60 a6,6 0 0 1 6,6 v36 a6,6 0 0 1 -6,6 h-60 a6,6 0 0 1 -6,-6 v-36 a6,6 0 0 1 6,-6 z" />
+	<!-- Card outline -->
+	<path
+		android:fillColor="#00000000"
+		android:strokeColor="#0D47A1"
+		android:strokeWidth="3"
+		android:pathData="M24,30 h60 a6,6 0 0 1 6,6 v36 a6,6 0 0 1 -6,6 h-60 a6,6 0 0 1 -6,-6 v-36 a6,6 0 0 1 6,-6 z" />
+	<!-- Scratch diagonal strokes -->
+	<path
+		android:fillColor="#00000000"
+		android:strokeColor="#90CAF9"
+		android:strokeWidth="6"
+		android:strokeLineCap="round"
+		android:pathData="M30,40 L78,62" />
+	<path
+		android:fillColor="#00000000"
+		android:strokeColor="#64B5F6"
+		android:strokeWidth="6"
+		android:strokeLineCap="round"
+		android:pathData="M28,52 L76,74" />
+	<path
+		android:fillColor="#00000000"
+		android:strokeColor="#42A5F5"
+		android:strokeWidth="6"
+		android:strokeLineCap="round"
+		android:pathData="M34,36 L82,58" />
+	<!-- Reveal code bar hint -->
+	<path
+		android:fillColor="#E3F2FD"
+		android:pathData="M30,66 h48 a3,3 0 0 1 0,6 h-48 a3,3 0 0 1 0,-6 z" />
+</vector>
+
+
